@@ -37,9 +37,9 @@ sync_mirror() {
   curl -L --fail --silent --show-error --max-time 60 "$source"
 }
 
-sync_mirror_with_direct() {
+sync_mirror_with_supplement() {
   local source="$1"
-  local direct_source="rule/direct.list"
+  local direct_source="$2"
   local upstream_file="$tmp_dir/china-max.upstream.list"
   local supplemental_file="$tmp_dir/china-max.supplemental.list"
   local supplemental_count
@@ -125,7 +125,10 @@ while IFS=$'\t' read -r target source mode extra; do
         sync_mirror "$source"
         ;;
       mirror-with-direct)
-        sync_mirror_with_direct "$source"
+        sync_mirror_with_supplement "$source" rule/direct.list
+        ;;
+      mirror-with-broker)
+        sync_mirror_with_supplement "$source" rule/broker-custom.list
         ;;
       geosite-domain-suffix)
         printf '## Supplemental entries: adult creator platforms and adult TLDs not present in source\n'

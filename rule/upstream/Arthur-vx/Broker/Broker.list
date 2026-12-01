@@ -1,7 +1,10 @@
 ## Synced Surge rule set
 ## Source: https://raw.githubusercontent.com/Arthur-vx/broker-rules/main/rule/Surge/Broker/Broker.list
-## Mode: mirror
+## Mode: mirror-with-broker
 ## Synced by: scripts/sync-rule-sets.sh
+
+## Supplemental source: rule/broker-custom.list
+## Supplemental rules added: 8
 
 # NAME: Broker
 # AUTHOR: MsMc
@@ -162,3 +165,13 @@ IP-CIDR,43.132.106.6/32,no-resolve
 IP-CIDR,43.132.106.8/32,no-resolve
 IP-CIDR,43.132.138.67/32,no-resolve
 IP-CIDR,1.15.158.0/24,no-resolve
+
+# Supplemental rules from rule/broker-custom.list
+DOMAIN-SUFFIX,fosunwealth.com
+DOMAIN-SUFFIX,fosunwealth.hk
+DOMAIN-SUFFIX,fosunxcf.com
+DOMAIN,h5.fotechwealth.com
+DOMAIN-SUFFIX,longbridge.cn
+DOMAIN-SUFFIX,thinkorswim.com
+DOMAIN-SUFFIX,schwaballiance.com
+DOMAIN,api.schwabapi.com

@@ -70,4 +70,5 @@ npm test
 - 清单中列出的模块脚本保留上游逻辑，只做模块正常运行所需的本地路径替换。
 - `rule/upstream` 完全由规则同步脚本生成，文件头会记录来源与处理模式。
 - `rule/ai.list` 由 AI 聚合脚本生成，补充条目维护在 `rule/ai-custom.list`。
+- Broker 镜像的补充条目维护在 `rule/broker-custom.list`，同步时自动合并去重。
 - 第三方资源的许可信息见 [`../module/panel/README.md`](../module/panel/README.md) 及各上游项目。

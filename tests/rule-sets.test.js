@@ -17,6 +17,7 @@ const brokerPath = path.join(
   "rule/upstream/Arthur-vx/Broker/Broker.list"
 );
 const directPath = path.join(root, "rule/direct.list");
+const brokerCustomPath = path.join(root, "rule/broker-custom.list");
 const chinaMaxPath = path.join(
   root,
   "rule/upstream/blackmatrix7/ChinaMax/ChinaMax_All.list"
@@ -80,5 +81,15 @@ test("mirrored Broker rules retain Futu and Longbridge coverage", () => {
     "DOMAIN,openapi-quote.longbridge.com",
   ]) {
     assert.ok(rules.has(rule), rule);
+  }
+});
+
+test("Broker aggregate retains each custom rule exactly once", () => {
+  const source = fs.readFileSync(brokerPath, "utf8");
+  const rules = readRules(brokerPath);
+  assert.match(source, /^## Mode: mirror-with-broker$/m);
+  assert.match(source, /^## Supplemental source: rule\/broker-custom\.list$/m);
+  for (const rule of readRules(brokerCustomPath)) {
+    assert.equal(rules.filter((candidate) => candidate === rule).length, 1, rule);
   }
 });
