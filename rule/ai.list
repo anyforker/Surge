@@ -8,11 +8,11 @@
 # SOURCE: rule/ai-custom.list
 # DOMAIN: 101
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 317
+# DOMAIN-SUFFIX: 319
 # IP-ASN: 4
 # IP-CIDR: 5
 # IP-CIDR6: 2
-# TOTAL: 434
+# TOTAL: 436
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.developer.meta.com
@@ -380,6 +380,8 @@ DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,q.eu-central-1.amazonaws.com
 DOMAIN-SUFFIX,q.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,recraft.ai
 DOMAIN-SUFFIX,repl.co
 DOMAIN-SUFFIX,repl.it
