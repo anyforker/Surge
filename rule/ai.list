@@ -8,11 +8,11 @@
 # SOURCE: rule/ai-custom.list
 # DOMAIN: 107
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 320
+# DOMAIN-SUFFIX: 321
 # IP-ASN: 4
 # IP-CIDR: 5
 # IP-CIDR6: 2
-# TOTAL: 443
+# TOTAL: 444
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.developer.meta.com
@@ -434,6 +434,7 @@ DOMAIN-SUFFIX,tron-sg.bytelemon.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,typesafe.ai
 DOMAIN-SUFFIX,udio.com
+DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
