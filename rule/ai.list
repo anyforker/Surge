@@ -8,11 +8,11 @@
 # SOURCE: rule/ai-custom.list
 # DOMAIN: 106
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 323
+# DOMAIN-SUFFIX: 325
 # IP-ASN: 4
 # IP-CIDR: 5
 # IP-CIDR6: 2
-# TOTAL: 445
+# TOTAL: 447
 
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.google.dev
@@ -319,7 +319,9 @@ DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,lmarena.ai
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,lumalabs.ai
