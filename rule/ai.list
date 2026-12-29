@@ -6,13 +6,13 @@
 # SOURCE: rule/upstream/EAlyce/OpenAI.list
 # SOURCE: rule/upstream/blackmatrix7/Gemini/Gemini.list
 # SOURCE: rule/ai-custom.list
-# DOMAIN: 176
+# DOMAIN: 177
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 393
+# DOMAIN-SUFFIX: 394
 # IP-ASN: 3
 # IP-CIDR: 5
 # IP-CIDR6: 2
-# TOTAL: 584
+# TOTAL: 586
 
 DOMAIN,ai-gateway.vercel.sh
 DOMAIN,ai.developer.meta.com
@@ -175,6 +175,7 @@ DOMAIN,speech.microsoft.com
 DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN,static.aiquickdraw.com
 DOMAIN,static.cloudflareinsights.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tempfile.aiquickdraw.com
@@ -538,6 +539,7 @@ DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stableaudio.com
 DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
